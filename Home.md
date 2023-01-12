@@ -22,15 +22,12 @@ It may be necessary to go back and repeat one or more of the previous steps to f
 
 ![image](https://user-images.githubusercontent.com/58069246/211961356-73d5a739-db05-4e28-887a-0b7934f9d169.png)
 
+The TQD algorithm is a technique used to drive a system beyond the limits of the adiabatic theorem. The adiabatic theorem states that if a state is in its eigenstate at the beginning and the Hamiltonian evolves slowly with time, it will stay in its eigenstate. But TQD allows for a faster evolution by using a unitary transformation to make the Hamiltonian diagonal and then adding an additional coupling Hamiltonian to cancel out the off-diagonal terms. This makes it possible to drive the system infinitely fast along the adiabatic path and achieve exact evolution of the eigenstates.
+The researchers have looked at two ways to transfer power wirelessly between two coils. The first way is the adiabatic method, which uses off-resonant coils and frequency sweeping, but takes longer and results in less efficiency. The second way is the TQD algorithm, which is more efficient and can transfer power faster by adding more interaction between the coils. The TQD method is also more robust and can handle changes in the parameters of the system better.
 
 
 
 
-Overall, the simplest method to finding the optimal solution for the parameters of a wireless power transfer system is to combine a thorough literature review, parametric analysis, simulation and modeling, prototyping and testing, and optimization algorithms in an iterative process to achieve the best performance.
-
-
-
-Ultimately, the choice of optimization algorithm will depend on the specific requirements of the problem, including the complexity of the problem, the computational resources available, and the desired accuracy of the solution.
 
 ## Unresolved Problems 
 There are many interesting and unresolved problems in electrical engineering, but here are a few examples:
